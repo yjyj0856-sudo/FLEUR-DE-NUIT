@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "EB Garamond", "Cormorant", Georgia, serif;
+  --font-sans: "Montserrat", system-ui, sans-serif;
+}
+
+/* Custom visual bloom & atmospheric style elements */
+.bg-amethyst-glow {
+  background: radial-gradient(circle at center, rgba(128, 37, 59, 0.15) 0%, transparent 70%);
+}
+
+.moody-img {
+  filter: contrast(1.1) brightness(0.85);
+  transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .moody-img {
+  filter: contrast(1.2) brightness(1.05);
+}
+
+/* Base scroll behavior */
+html {
+  scroll-behavior: smooth;
+  background-color: #0c0e15;
+}
+
+/* Custom interactive inputs to match the brand specification: sharp, minimal, and premium */
+.btn-primary {
+  border: 1px solid #e5c276;
+  color: #e2e2ec;
+  padding: 12px 32px;
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  cursor: pointer;
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(135deg, transparent 0%, rgba(128, 37, 59, 0.4) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: -1;
+}
+
+.btn-primary:hover::before {
+  opacity: 1;
+}
+
+.btn-primary:hover {
+  border-color: #e2e2ec;
+  color: #ffb2bc;
+  box-shadow: 0 0 15px rgba(229, 194, 118, 0.2);
+}
+
+.btn-secondary {
+  position: relative;
+  color: #e2e2ec;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  padding-bottom: 4px;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.btn-secondary::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: 0;
+  left: 50%;
+  background-color: #e5c276;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.btn-secondary:hover::after {
+  width: 100%;
+}
+
+.nav-link {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #d0c5b4;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #e5c276;
+}
+
+/* Custom scrollbars for extra premium aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0c0e15;
+}
+::-webkit-scrollbar-thumb {
+  background: #1d1f27;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #33343c;
+}

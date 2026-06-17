@@ -1,0 +1,6 @@
+{
+  "name": "Fleur de Nuit",
+  "description": "FLEUR DE NUIT - Luxury Botanical Art, Ephemeral Masterpieces, and Atelier Reservations",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
